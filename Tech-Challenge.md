@@ -2,7 +2,7 @@
 
 Integrantes:
 
-Diego Nassula RM 353126
+Diego Nassula
 
 ### Descrição do problema
 
