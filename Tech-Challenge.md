@@ -2,8 +2,9 @@
 
 Integrantes:
 
-Diego Nassula
-Bruno Eduardo Martins Rosselli
+- Diego Nassula
+- Bruno Eduardo Martins Rosselli
+- Adicione seu nome abaixo 
 
 ### Descrição do problema
 
