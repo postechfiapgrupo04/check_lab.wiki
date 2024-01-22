@@ -3,6 +3,7 @@
 Integrantes:
 
 Diego Nassula
+Bruno Eduardo Martins Rosselli
 
 ### Descrição do problema
 
