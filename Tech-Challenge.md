@@ -2,6 +2,9 @@
 
 [Projeto_Check_Lab_-_Driven_Domain_Design_ (1).pdf](https://github.com/postechfiapgrupo04/check_lab/files/14044477/Projeto_Check_Lab_-_Driven_Domain_Design_.1.pdf)
 
+## COLLECTION (POSTMAN)
+https://drive.google.com/drive/folders/1lXo6bFX3ULyay81LTfJN2IaKZCTzegyq
+
 ## Grupo 04
 
 Integrantes:
